@@ -19,7 +19,7 @@ from orders o
 join customers c on o.customer_id = c.id
 order by o.order_date desc;
 
--- chi tiết hóa đơn
+-- chi tiết hóa đơnn
 select c.full_name, o.order_date, p.product_name, od.quantity, p.price
 from order_details od
 join orders o on od.order_id = o.id
